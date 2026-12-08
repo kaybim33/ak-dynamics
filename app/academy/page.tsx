@@ -38,6 +38,7 @@ export default function AcademyPage() {
           <nav aria-label="Academy navigation" className="flex flex-wrap items-center gap-5 text-sm font-bold">
             <a href="/" className="hover:underline">Home</a>
             <a href="#curriculum" className="hover:underline">Curriculum</a>
+            <a href="/kids-coding-game.html" className="hover:underline">Coding Game</a>
             <a href="#structure" className="hover:underline">How It Works</a>
             <a href="#inquiry" className="rounded-lg bg-orange-500 px-4 py-2 hover:bg-orange-600">Parent Inquiry</a>
           </nav>
@@ -107,6 +108,14 @@ export default function AcademyPage() {
               <h3 className="text-xl font-black">{heading}</h3><p className="mt-3 leading-7 text-slate-600">{description}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 py-16">
+        <div className="rounded-2xl bg-gradient-to-br from-[#075d73] via-[#087c8f] to-[#1453a2] p-8 text-white shadow-xl sm:p-10">
+          <h2 className="text-3xl font-black">Try our coding game</h2>
+          <p className="mt-4 max-w-2xl leading-7 text-cyan-50">Code Quest is a free block-coding game for kids. Snap colourful blocks together and guide Bolt the robot through three mazes to collect the stars. No sign-up needed.</p>
+          <a href="/kids-coding-game.html" className="mt-7 inline-block rounded-lg bg-orange-500 px-7 py-4 font-extrabold shadow-lg hover:bg-orange-600">Play Code Quest</a>
         </div>
       </section>
 
