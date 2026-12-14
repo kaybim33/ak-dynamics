@@ -39,6 +39,7 @@ export default function AcademyPage() {
             <a href="/" className="hover:underline">Home</a>
             <a href="#curriculum" className="hover:underline">Curriculum</a>
             <a href="/kids-coding-game.html" className="hover:underline">Coding Game</a>
+            <a href="/kids-ai.html" className="hover:underline">Kids AI Classes</a>
             <a href="#structure" className="hover:underline">How It Works</a>
             <a href="#inquiry" className="rounded-lg bg-orange-500 px-4 py-2 hover:bg-orange-600">Parent Inquiry</a>
           </nav>
@@ -54,6 +55,7 @@ export default function AcademyPage() {
           <div className="mt-9 flex flex-wrap gap-4">
             <a href="#inquiry" className="rounded-lg bg-orange-500 px-7 py-4 font-extrabold shadow-lg hover:bg-orange-600">Ask About Enrollment</a>
             <a href="#curriculum" className="rounded-lg border border-white/50 px-7 py-4 font-extrabold hover:bg-white/10">Explore the Curriculum</a>
+            <a href="/kids-ai.html" className="rounded-lg border border-white/50 px-7 py-4 font-extrabold hover:bg-white/10">Kids AI Classes — First Class Free</a>
           </div>
         </div>
       </section>
